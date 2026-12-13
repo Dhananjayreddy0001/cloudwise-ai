@@ -1,0 +1,9 @@
+Service,Cost
+EC2,250
+S3,45
+RDS,180
+Lambda,25
+CloudWatch,30
+EC2,150
+S3,20
+RDS,50
