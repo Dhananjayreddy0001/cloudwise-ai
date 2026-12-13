@@ -14,13 +14,17 @@ app = FastAPI(
 )
 
 
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=[
+        "https://cloudwise-ai-1.onrender.com"
+    ],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"]
 )
+
 
 
 class RecommendationRequest(BaseModel):
