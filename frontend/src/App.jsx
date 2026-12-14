@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API = import.meta.env.VITE_API_URL || "https://cloudwise-ai-80l8.onrender.com";
 
 function App() {
   const [file, setFile] = useState(null);
